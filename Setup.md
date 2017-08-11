@@ -1,7 +1,6 @@
 # 1) Frontend (web application)
 
-Serve the frontend folder with your favorite HTTP server. Simply double-clicking index.html may also work. Personally, I recommend this, though:
-
+Serve the frontend folder with your favorite HTTP server. Personally, I recommend this one:
 * Install NodeJS and npm
 * Run `npm install -g http-server`
 * Navigate to the folder you want to serve
