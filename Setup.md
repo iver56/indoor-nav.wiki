@@ -10,7 +10,7 @@ Serve the frontend folder with your favorite HTTP server. Simply double-clicking
 # 2) Backend (Python)
 Downloading and installing data science-related python packages manually can be hard and tedious. Anaconda to the rescue! It's basically a bundle that includes python and a number of common python dependencies. It may take a few minutes to download and install.
 
-# Windows
+## Windows
 
 Download and install Anaconda (Python 3.6 version, 64-bit installer): https://www.continuum.io/downloads#windows
 
@@ -24,11 +24,11 @@ Start "Anaconda Prompt" and run
 
 Check your installation by running `python -c "import sklearn"`. If no error appears, the installation should be fine. If it outputs "Using TensorFlow backend.", that's okay.
 
-# Ubuntu
+## Ubuntu
 
 https://docs.continuum.io/anaconda/install-linux
 
-# Setting up your IDE
+## Setting up your IDE
 It's a good idea to tell your integrated development environment (IDE) which Python interpreter you're using, so it can run Python scripts in the correct environment and be smart about coding assistance features such as code completion.
 
 More info: https://docs.continuum.io/anaconda/ide_integration
