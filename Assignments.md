@@ -6,4 +6,4 @@ Things to try:
 * Split the dataset into two groups: Training and validation. Train the model on the training data, then check how well it performs on the validation data.
 * Represent the signal strengths in numbers that are close to zero when the signal is weak and close to 1 when the signal is strong. E.g. search for "convert decibel to amplitude" online
 * In the real world, new obstacles can appear and block signals in new ways. Can the model handle this? You can augment your dataset by creating examples where one of the beacons has slightly weaker signal than in the original example. Essentially, you're adding a bit of noise to one of the signal strengths.
-* In the real world, beacons can stop working. Augment your dataset by creating examples where the signal from one of the beacons is infinitely weak.
+* In the real world, beacons can stop working. Augment your dataset by creating examples where the signal from one of the beacons is infinitely weak. Another way to simulate missing beacons is training a neural network with dropout on the input layer.
