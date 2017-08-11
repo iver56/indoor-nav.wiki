@@ -1,1 +1,3 @@
-Welcome to the indoor-nav wiki!
+* [Setup](Setup)
+* [Getting started](Getting started)
+* [Assignments](Assignments)
