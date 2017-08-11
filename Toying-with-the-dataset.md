@@ -2,7 +2,7 @@ Once you've got yourself a dataset, you can start playing around with it. For ex
 
 You can find an example script for getting started here:
 
-[/backend/train_sklearn.py](https://github.com/iver56/indoor-nav/blob/master/backend/train_sklearn.py)
+[/backend/train_model.py](https://github.com/iver56/indoor-nav/blob/master/backend/train_model.py)
 
 This script assumes that you've placed your `beacon-dataset.json` file in the `data` folder.
 
