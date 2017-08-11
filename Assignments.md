@@ -1,0 +1,9 @@
+Once you've got yourself a dataset, you can start playing around with it. For example, try to train a Support Vector Machine on it. This machine learning algorithm is also called a "large margin classifier". Search for this online if you want to delve into the details of how this algorithm works.
+
+When you have successfully trained a model, this model can be used for prediction. E.g. give it beacon signal strengths, and it'll try to predict the area.
+
+Things to try:
+* Split the dataset into two groups: Training and validation. Train the model on the training data, then check how well it performs on the validation data.
+* Represent the signal strengths in numbers that are close to zero when the signal is weak and close to 1 when the signal is strong. E.g. search for "convert decibel to amplitude" online
+* In the real world, new obstacles can appear and block signals in new ways. Can the model handle this? You can augment your dataset by creating examples where one of the beacons has slightly weaker signal than in the original example. Essentially, you're adding a bit of noise to one of the signal strengths.
+* In the real world, beacons can stop working. Augment your dataset by creating examples where the signal from one of the beacons is infinitely weak.
