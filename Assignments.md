@@ -1,4 +1,8 @@
-Once you've got yourself a dataset, you can start playing around with it. For example, try to train a Support Vector Machine on it. This machine learning algorithm is also called a "large margin classifier". Search for this online if you want to delve into the details of how this algorithm works.
+Once you've got yourself a dataset, you can start playing around with it. For example, try to train a Support Vector Machine on it. You can find an example of such a script here:
+
+[/backend/train_sklearn.py](https://github.com/iver56/indoor-nav/blob/master/backend/train_sklearn.py)
+
+This machine learning algorithm is also called a "large margin classifier". Search for this online if you want to delve into the details of how this algorithm works.
 
 When you have successfully trained a model, this model can be used for prediction. E.g. give it beacon signal strengths, and it'll try to predict the area.
 
