@@ -28,6 +28,8 @@ Check your installation by running `python -c "import sklearn"`. If no error app
 
 https://docs.continuum.io/anaconda/install-linux
 
+`conda install scipy scikit-learn`
+
 ## Setting up your IDE
 It's a good idea to tell your integrated development environment (IDE) which Python interpreter you're using, so it can run Python scripts in the correct environment and be smart about coding assistance features such as code completion.
 
