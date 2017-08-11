@@ -36,4 +36,4 @@ It's a good idea to tell your integrated development environment (IDE) which Pyt
 More info: https://docs.continuum.io/anaconda/ide_integration
 
 # Moving on
-When you're all set up, move on to the `Getting started` page to start toying around
+When you're all set up, move on to the [Getting started](Getting-started) page to start toying around
