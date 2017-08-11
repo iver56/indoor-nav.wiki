@@ -22,7 +22,7 @@ Start "Anaconda Prompt" and run
 
 `conda install scipy scikit-learn`
 
-Check your installation by running `python -c "import sklearn"`. If no error appears, the installation should be fine. If it outputs "Using TensorFlow backend.", that's okay.
+Check your installation by running `python -c "import sklearn"`. If no error appears, the installation should be fine.
 
 ## Ubuntu
 
