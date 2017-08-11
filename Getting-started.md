@@ -242,3 +242,5 @@ Open the frontend (index.html) in your favorite browser. This is a tiny signal s
   ]
 }
 ```
+
+The first item in the `y` array is the label of the first item in the `x` array
