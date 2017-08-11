@@ -4,7 +4,9 @@ You can find an example script for getting started here:
 
 [/backend/train_sklearn.py](https://github.com/iver56/indoor-nav/blob/master/backend/train_sklearn.py)
 
-When you have successfully trained a model, this model can be used for prediction. E.g. give it beacon signal strengths, and it'll try to predict the area.
+This script assumes that you've placed your `beacon-dataset.json` file in the `data` folder.
+
+When you have successfully trained a model, this model can be used for prediction. E.g. feed it beacon signal strengths, and it'll try to predict the area id.
 
 Things to try:
 * Split the dataset into two groups: Training and validation. Train the model on the training data, then check how well it performs on the validation data.
