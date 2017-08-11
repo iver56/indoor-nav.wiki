@@ -1,6 +1,6 @@
 # Create a dataset
 
-Open the frontend (index.html) in your favorite browser. This is a tiny signal simulator. It can load an image of a floor plan, and you can add beacons and areas. Also, for each area, you can add a couple of points that are within that area. For each of those points, signal strengths from the beacons are measured. You can download this dataset as a json file.
+Open the frontend (index.html) in your favorite browser. This is a simple signal simulator. It can load an image of a floor plan, and you can add beacons and areas. Also, for each area, you can add a couple of points that are within that area. For each of those points, signal strengths from the beacons are measured. You can download this dataset as a json file.
 
 ![Frontend demo](https://raw.githubusercontent.com/iver56/indoor-nav/master/frontend-demo.gif)
 
