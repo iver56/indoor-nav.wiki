@@ -1,4 +1,4 @@
-Once you've got yourself a dataset, you can start playing around with it. For example, try to train a Support Vector Machine on it. This machine learning algorithm is also called a "large margin classifier". Search for this online if you want to delve into the details of how this algorithm works.
+Once you've got yourself a dataset, you can start playing around with it. For example, try to train a Support Vector Machine on it. This machine learning algorithm is also called a "large margin classifier". Check out [this interactive SVM demo](http://cs.stanford.edu/people/karpathy/svmjs/demo/) to get a feeling of how it behaves. If you want to delve into the details of how the algorithm works, Google it.
 
 You can find an example script for getting started here:
 
