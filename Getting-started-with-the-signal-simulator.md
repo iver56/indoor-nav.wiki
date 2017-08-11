@@ -243,4 +243,6 @@ Open the frontend (index.html) in your favorite browser. This is a simple signal
 }
 ```
 
-The first item in the `y` array is the label of the first item in the `x` array
+The first item in the `y` array is the label of the first item in the `x` array.
+
+Now that you've got yourself a dataset, you can [train a model on it](Toying-with-the-dataset)
